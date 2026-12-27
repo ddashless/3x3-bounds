@@ -1,0 +1,63 @@
+completions: 71738 states 162000 words
+single line 0, distance 1
+  level 8: marked 36135468, new 36135468, tested 60, solved 60, OPEN 0, 1.3s
+  level 9: marked 295000924, new 258865456, tested 60, solved 60, OPEN 0, 28.7s
+  level 10: marked 1281727450, new 986726526, tested 60, solved 60, OPEN 0, 34.6s
+  level 11: marked 4373439832, new 3091712382, tested 60, solved 60, OPEN 0, 25.6s
+  level 12: marked 9381978016, new 5008538184, tested 60, solved 60, OPEN 0, 29.6s
+  level 13: marked 14678177912, new 5296199896, tested 60, solved 60, OPEN 0, 43.2s
+  level 14: marked 18831447076, new 4153269164, tested 60, solved 60, OPEN 0, 34.0s
+  level 15: marked 19501505436, new 670058360, tested 60, solved 60, OPEN 0, 74.8s
+single line 3, distance 4
+  level 8: marked 4399570, new 4399570, tested 60, solved 60, OPEN 0, 0.2s
+  level 9: marked 42740276, new 38340706, tested 60, solved 60, OPEN 0, 2.8s
+  level 10: marked 237958118, new 195217842, tested 60, solved 60, OPEN 0, 3.0s
+  level 11: marked 1220985384, new 983027266, tested 60, solved 60, OPEN 0, 2.3s
+  level 12: marked 4530326616, new 3309341232, tested 60, solved 60, OPEN 0, 2.5s
+  level 13: marked 10422409666, new 5892083050, tested 60, solved 60, OPEN 0, 1.4s
+  level 14: marked 16209646502, new 5787236836, tested 60, solved 60, OPEN 0, 2.3s
+  level 15: marked 19212122948, new 3002476446, tested 60, solved 60, OPEN 0, 5.9s
+single line 4, distance 5
+  level 8: marked 4276182, new 4276182, tested 60, solved 60, OPEN 0, 0.3s
+  level 9: marked 41539466, new 37263284, tested 60, solved 60, OPEN 0, 1.6s
+  level 10: marked 231693016, new 190153550, tested 60, solved 60, OPEN 0, 3.2s
+  level 11: marked 1184186158, new 952493142, tested 60, solved 60, OPEN 0, 4.0s
+  level 12: marked 4416884428, new 3232698270, tested 60, solved 60, OPEN 0, 2.4s
+  level 13: marked 10337640446, new 5920756018, tested 60, solved 60, OPEN 0, 1.3s
+  level 14: marked 16244341410, new 5906700964, tested 60, solved 60, OPEN 0, 1.9s
+  level 15: marked 19242704996, new 2998363586, tested 60, solved 60, OPEN 0, 4.9s
+single line 1, distance 8
+  level 8: marked 256, new 256 (too few to sample)
+  level 9: marked 4864, new 4608 (too few to sample)
+  level 10: marked 29184, new 24320 (too few to sample)
+  level 11: marked 205824, new 176640, tested 60, solved 60, OPEN 0, 1.2s
+  level 12: marked 1372672, new 1166848, tested 60, solved 60, OPEN 0, 0.2s
+  level 13: marked 8000000, new 6627328, tested 60, solved 60, OPEN 0, 0.0s
+  level 14: marked 44444160, new 36444160, tested 60, solved 60, OPEN 0, 0.0s
+  level 15: marked 223599360, new 179155200, tested 60, solved 60, OPEN 0, 0.0s
+single line 47, distance 6
+  level 8: marked 735104, new 735104, tested 60, solved 60, OPEN 0, 0.7s
+  level 9: marked 7180608, new 6445504, tested 60, solved 60, OPEN 0, 0.3s
+  level 10: marked 45641072, new 38460464, tested 60, solved 60, OPEN 0, 0.5s
+  level 11: marked 264628500, new 218987428, tested 60, solved 60, OPEN 0, 0.7s
+  level 12: marked 1253457562, new 988829062, tested 60, solved 60, OPEN 0, 0.7s
+  level 13: marked 4529629712, new 3276172150, tested 60, solved 60, OPEN 0, 0.4s
+  level 14: marked 10851910894, new 6322281182, tested 60, solved 60, OPEN 0, 0.3s
+  level 15: marked 17165692808, new 6313781914, tested 60, solved 60, OPEN 0, 0.5s
+single line 48, distance 5
+  level 8: marked 3336444, new 3336444, tested 60, solved 60, OPEN 0, 0.2s
+  level 9: marked 32037368, new 28700924, tested 60, solved 60, OPEN 0, 2.2s
+  level 10: marked 184797892, new 152760524, tested 60, solved 60, OPEN 0, 2.3s
+  level 11: marked 992997841, new 808199949, tested 60, solved 60, OPEN 0, 2.5s
+  level 12: marked 3903921863, new 2910924022, tested 60, solved 60, OPEN 0, 2.1s
+  level 13: marked 9743152766, new 5839230903, tested 60, solved 60, OPEN 0, 1.2s
+  level 14: marked 15882420819, new 6139268053, tested 60, solved 60, OPEN 0, 1.4s
+  level 15: marked 19179240606, new 3296819787, tested 60, solved 60, OPEN 0, 3.2s
+TOTAL marked single 10: tested 300, solved 300, open 0
+TOTAL marked single 11: tested 360, solved 360, open 0
+TOTAL marked single 12: tested 360, solved 360, open 0
+TOTAL marked single 13: tested 360, solved 360, open 0
+TOTAL marked single 14: tested 360, solved 360, open 0
+TOTAL marked single 15: tested 360, solved 360, open 0
+TOTAL marked single 8: tested 300, solved 300, open 0
+TOTAL marked single 9: tested 300, solved 300, open 0

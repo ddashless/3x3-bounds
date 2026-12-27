@@ -1,0 +1,46 @@
+count X0 L0 words 1 distinct 1
+count X0 L1 words 22 distinct 22
+count X0 L2 words 220 distinct 217
+count X0 L3 words 2896 distinct 2532
+count X0 L4 words 35656 distinct 27870
+count X0 L5 words 493944 distinct 274446
+count X0 L6 words 6733880 distinct 2493672
+count X1 L0 words 0 distinct 0
+count X1 L1 words 4 distinct 4
+count X1 L2 words 76 distinct 76
+count X1 L3 words 748 distinct 712
+count X1 L4 words 11556 distinct 9520
+count X1 L5 words 141732 distinct 96096
+count X1 L6 words 2129804 distinct 964012
+count X2 L0 words 0 distinct 0
+count X2 L1 words 0 distinct 0
+count X2 L2 words 4 distinct 4
+count X2 L3 words 76 distinct 76
+count X2 L4 words 848 distinct 776
+count X2 L5 words 13616 distinct 10344
+count X2 L6 words 169788 distinct 103884
+count X3 L0 words 0 distinct 0
+count X3 L1 words 0 distinct 0
+count X3 L2 words 0 distinct 0
+count X3 L3 words 8 distinct 8
+count X3 L4 words 152 distinct 152
+count X3 L5 words 1952 distinct 1596
+count X3 L6 words 34272 distinct 20812
+level 0 planted 0 missing 0
+level 1 planted 0 missing 0
+level 2 planted 0 missing 0
+level 3 planted 0 missing 0
+level 4 planted 0 missing 0
+level 5 planted 0 missing 0
+level 6 planted 0 missing 0
+level 7 planted 2 missing 0
+level 8 planted 77 missing 0
+level 8: all 1168 set bits solved directly: good 1168 bad 0
+level 9 planted 2405 missing 0
+level 10 planted 51299 missing 0
+level 11 planted 200000 missing 0
+sweep to 12: 671383747 set; 4000000 random entries compared with the definition, 137638 set, wrong 0; planted missing 0
+sweep to 13: 4930328897 set; 4000000 random entries compared with the definition, 1010297 set, wrong 0; planted missing 0
+sweep to 14: 18143867383 set; 4000000 random entries compared with the definition, 3720343 set, wrong 0; planted missing 0
+sweep to 15: 19508428578 set; 4000000 random entries compared with the definition, 4000000 set, wrong 0; planted missing 0
+detour yes 19058 of 20000, not confirmed by the direct solver 0

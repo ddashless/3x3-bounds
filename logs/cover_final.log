@@ -1,0 +1,14 @@
+turn tables ok, 16 symmetries
+1 lines, uncovered 2211362912, 1s
+500 lines, uncovered 694105468, 180s
+1000 lines, uncovered 235859224, 272s
+1500 lines, uncovered 81597598, 325s
+2000 lines, uncovered 29190752, 360s
+2500 lines, uncovered 10609616, 392s
+3000 lines, uncovered 3813260, 421s
+3500 lines, uncovered 1389310, 448s
+4000 lines, uncovered 460182, 477s
+4500 lines, uncovered 137510, 504s
+5000 lines, uncovered 30326, 532s
+5500 lines, uncovered 1086, 558s
+lines 5600 uncovered 0 of 2217093120

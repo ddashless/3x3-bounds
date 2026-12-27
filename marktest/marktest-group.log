@@ -1,0 +1,20 @@
+completions: 71738 states 162000 words
+group line 1174, distance 8
+  level 12: marked 750443979, new 750443979, tested 30, solved 30, OPEN 0, 18.6s
+  level 12: marked 750443979, new 750443979, control 4 not marked, solvable 0, not solvable 4, 79.5s
+  level 13: marked 7418115842, new 6667671863, tested 30, solved 30, OPEN 0, 97.6s
+  level 14: marked 18933344332, new 11515228490, tested 30, solved 30, OPEN 0, 12.3s
+group line 2162, distance 7
+  level 12: marked 464808640, new 464808640, tested 30, solved 30, OPEN 0, 19.5s
+  level 12: marked 464808640, new 464808640, control 4 not marked, solvable 0, not solvable 4, 95.5s
+  level 13: marked 5102246179, new 4637437539, tested 30, solved 30, OPEN 0, 177.2s
+  level 14: marked 17472785747, new 12370539568, tested 30, solved 30, OPEN 0, 15.9s
+group line 3834, distance 7
+  level 12: marked 463307146, new 463307146, tested 30, solved 30, OPEN 0, 7.8s
+  level 12: marked 463307146, new 463307146, control 4 not marked, solvable 0, not solvable 4, 48.8s
+  level 13: marked 4944322372, new 4481015226, tested 30, solved 30, OPEN 0, 66.7s
+  level 14: marked 17150352788, new 12206030416, tested 30, solved 30, OPEN 0, 9.1s
+TOTAL control, not marked group 12: tested 12, solved 0, open 12
+TOTAL marked group 12: tested 90, solved 90, open 0
+TOTAL marked group 13: tested 90, solved 90, open 0
+TOTAL marked group 14: tested 90, solved 90, open 0

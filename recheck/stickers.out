@@ -1,0 +1,26 @@
+ATM positions by depth [1, 45, 1347, 39631]
+count X0 L0 words 1 distinct 1
+count X0 L1 words 22 distinct 22
+count X0 L2 words 220 distinct 217
+count X0 L3 words 2896 distinct 2532
+count X0 L4 words 35656 distinct 27870
+count X0 L5 words 493944 distinct 274446
+count X1 L0 words 0 distinct 0
+count X1 L1 words 4 distinct 4
+count X1 L2 words 76 distinct 76
+count X1 L3 words 748 distinct 712
+count X1 L4 words 11556 distinct 9520
+count X1 L5 words 141732 distinct 96096
+count X2 L0 words 0 distinct 0
+count X2 L1 words 0 distinct 0
+count X2 L2 words 4 distinct 4
+count X2 L3 words 76 distinct 76
+count X2 L4 words 848 distinct 776
+count X2 L5 words 13616 distinct 10344
+count X3 L0 words 0 distinct 0
+count X3 L1 words 0 distinct 0
+count X3 L2 words 0 distinct 0
+count X3 L3 words 8 distinct 8
+count X3 L4 words 152 distinct 152
+count X3 L5 words 1952 distinct 1596
+done
