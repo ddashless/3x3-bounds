@@ -1,0 +1,13 @@
+corner classes 934778, states covered 88179840 of 88179840
+100 positions
+plan 1141 groups, hub classes 18474
+depth 1: 218987 classes
+depth 2: 2790118 classes
+depth 3: 30634334 classes
+depth 4: 102195262 classes
+open 78625656
+edge arrangements 34650, corner classes 153090 (distinct twist triples 153090)
+listed by the six-view join: 100 of 100 (looked through 113992929)  34s
+tables 47s
+near table 5304, 21 turns inside H
+solved 100, not solved 0, end tests 1768097, 48s

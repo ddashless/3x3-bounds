@@ -1,0 +1,70 @@
+plan 1141 groups, hub classes 18474
+depth 1: 218987 classes
+depth 2: 2790118 classes
+depth 3: 30634334 classes
+depth 4: 102195262 classes
+open 78625656 = 0.03546
+edge arrangements 34650, corner classes 153090 (distinct twist triples 153090)
+corner classes 934778, states covered 88179840 of 88179840
+ready 40s, 935 chunks
+LIGHT 0 positions 41735437 kept 7483719, small steps 758530 (left 39122), big steps 6725189, 22s
+no chunk to take, now segments
+SEGMENT 0 part 0 of 3 left 596 of 131072, 2s
+SEGMENT 0 part 1 of 3 left 6739 of 131072, 1s
+SEGMENT 0 part 2 of 3 left 4913 of 98715, 2s
+SEGMENT 50 part 1 of 4 left 0 of 131072, 1s
+SEGMENT 50 part 2 of 4 left 7868 of 131072, 26s
+SEGMENT 50 part 3 of 4 left 1362 of 32253, 0s
+SEGMENT 50 part 0 of 4 left 8177 of 131072, 1s
+SEGMENT 350 part 1 of 12 left 43919 of 131072, 632s
+SEGMENT 350 part 2 of 12 left 46705 of 131072, 526s
+SEGMENT 350 part 3 of 12 left 6432 of 131072, 75s
+SEGMENT 350 part 4 of 12 left 1275 of 131072, 25s
+SEGMENT 350 part 5 of 12 left 11017 of 131072, 100s
+SEGMENT 350 part 6 of 12 left 3202 of 131072, 57s
+SEGMENT 350 part 7 of 12 left 13650 of 131072, 110s
+SEGMENT 350 part 8 of 12 left 10589 of 131072, 151s
+SEGMENT 350 part 9 of 12 left 3134 of 131072, 64s
+SEGMENT 350 part 10 of 12 left 5967 of 131072, 2s
+SEGMENT 350 part 11 of 12 left 6069 of 62422, 1s
+SEGMENT 350 part 0 of 12 left 23384 of 131072, 9s
+SEGMENT 400 part 0 of 2 left 5462 of 131072, 1s
+SEGMENT 400 part 1 of 2 left 1654 of 79107, 1s
+SEGMENT 450 part 0 of 3 left 5031 of 131072, 2s
+SEGMENT 450 part 1 of 3 left 3177 of 131072, 1s
+SEGMENT 450 part 2 of 3 left 2476 of 38937, 0s
+SEGMENT 500 part 2 of 3 left 459 of 89570, 1s
+SEGMENT 500 part 0 of 3 left 6081 of 131072, 2s
+SEGMENT 500 part 1 of 3 left 8912 of 131072, 2s
+SEGMENT 550 part 1 of 2 left 2106 of 118218, 1s
+SEGMENT 550 part 0 of 2 left 6063 of 131072, 2s
+SEGMENT 600 part 2 of 3 left 1245 of 36715, 1s
+SEGMENT 600 part 0 of 3 left 5160 of 131072, 2s
+SEGMENT 600 part 1 of 3 left 4220 of 131072, 2s
+SEGMENT 650 part 2 of 3 left 18479 of 127424, 1s
+SEGMENT 650 part 0 of 3 left 6473 of 131072, 1s
+SEGMENT 650 part 1 of 3 left 2492 of 131072, 2s
+SEGMENT 700 part 2 of 3 left 5452 of 86814, 1s
+SEGMENT 700 part 0 of 3 left 21126 of 131072, 1s
+SEGMENT 700 part 1 of 3 left 23231 of 131072, 1s
+SEGMENT 750 part 10 of 18 left 18946 of 131072, 138s
+SEGMENT 750 part 11 of 18 left 31128 of 131072, 126s
+SEGMENT 750 part 12 of 18 left 11015 of 131072, 20s
+SEGMENT 750 part 13 of 18 left 12086 of 131072, 37s
+SEGMENT 750 part 14 of 18 left 16243 of 131072, 38s
+SEGMENT 750 part 15 of 18 left 19889 of 131072, 27s
+SEGMENT 750 part 16 of 18 left 10475 of 131072, 4s
+SEGMENT 750 part 17 of 18 left 4224 of 56774, 1s
+SEGMENT 750 part 0 of 18 left 20930 of 131072, 17s
+SEGMENT 750 part 1 of 18 left 35981 of 131072, 223s
+SEGMENT 750 part 2 of 18 left 16012 of 131072, 241s
+SEGMENT 750 part 3 of 18 left 1858 of 131072, 44s
+SEGMENT 750 part 4 of 18 left 3656 of 131072, 59s
+SEGMENT 750 part 5 of 18 left 40792 of 131072, 66s
+SEGMENT 750 part 6 of 18 left 29094 of 131072, 85s
+SEGMENT 750 part 7 of 18 left 7016 of 131072, 41s
+SEGMENT 750 part 8 of 18 left 707 of 131072, 27s
+SEGMENT 750 part 9 of 18 left 11355 of 131072, 49s
+round 0: open 56, done here 56
+round 1: open 0, done here 0
+no segment left

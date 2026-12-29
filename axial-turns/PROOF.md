@@ -1,10 +1,24 @@
 # At most 19 axial turns
 
+One move turns the two opposite faces of one axis by any amounts, not both zero. There are 45 such moves. `final.txt` is the list of everything the search had to show.
+
 **Status.** Every line of the list was shown by one program and then again, in full, by a second one written separately. Neither found an open position. Nobody outside has reviewed this, and nothing here is checked in Lean.
+
+## How sure is each part?
+
+| Step | Evidence |
+|---|---|
+| The list covers every position | Two separately written programs, both with 0 blocks uncovered (`logs/cover_final.log`, `recheck/cover.log`) |
+| Each of the 5,600 lines of the list holds | Two separately written programs, each run in full on all 5,600 lines, with none failed |
+| The argument that joins the two | By hand, below |
+
+## Quick check
+
+`python3 check_logs.py` checks in a second that the saved logs cover the whole list with nothing left open. It does not repeat the search.
 
 ## Argument
 
-The method is that of Rokicki, Kociemba, Davidson and Dethridge for face turns, on Kociemba's subgroup. See the credits in [README.md](README.md#credits).
+The method is that of Rokicki, Kociemba, Davidson and Dethridge for face turns, on Kociemba's subgroup. See the credits in [README.md](../README.md#credits).
 
 1. H = <U, D, F2, B2, L2, R2> has 19,508,428,800 positions. It splits all positions into 2,217,093,120 blocks of that size.
 2. Take a block, and the 15 blocks reached from it by the turns of one axis. This is a **group** of 16 blocks. Any two of them are one move apart, and one coordinate h in H names a position in each of the 16.

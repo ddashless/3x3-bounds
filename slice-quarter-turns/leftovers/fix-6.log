@@ -1,0 +1,11 @@
+plan 1141 groups, hub classes 18474
+depth 1: 218987 classes
+depth 2: 2790118 classes
+depth 3: 30634334 classes
+depth 4: 102195262 classes
+open cosets 78625656 = 0.03546  11s
+groups read, 0 missing, leftovers 53837924
+leftover table ready 165s
+walks per hub class 7390 (sum 136514858)  221s
+share 6 of 8: leftovers 6419605, tried 47444070363, not fine 3936, 1310s (110 core-ns each)
+DONE

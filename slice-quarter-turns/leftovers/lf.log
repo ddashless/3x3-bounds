@@ -1,0 +1,34 @@
+# All 8 shares, 31,445 positions. 'missing' counts the chunk numbers 8 to 934, which do not exist in this step.
+corner classes 934778, states covered 88179840 of 88179840
+ready 27s
+SOLVED 0 positions 4204 of 4204 open 268 0s
+SOLVED 1 positions 3766 of 3766 open 266 0s
+SOLVED 2 positions 3665 of 3665 open 183 0s
+SOLVED 3 positions 3847 of 3847 open 268 1s
+SOLVED 4 positions 3744 of 3744 open 204 0s
+SOLVED 5 positions 4143 of 4143 open 231 1s
+SOLVED 6 positions 3936 of 3936 open 285 2s
+SOLVED 7 positions 4140 of 4140 open 196 0s
+no file left, 927 missing
+corner classes 934778, states covered 88179840 of 88179840
+ready 23s
+SOLVED 0 positions 268 of 268 open 0 0s
+SOLVED 1 positions 266 of 266 open 0 0s
+SOLVED 2 positions 183 of 183 open 0 0s
+SOLVED 3 positions 268 of 268 open 0 1s
+SOLVED 4 positions 204 of 204 open 0 0s
+SOLVED 5 positions 231 of 231 open 0 0s
+SOLVED 6 positions 285 of 285 open 0 0s
+SOLVED 7 positions 196 of 196 open 0 0s
+no file left, 927 missing
+corner classes 934778, states covered 88179840 of 88179840
+ready 21s
+SOLVED 0 positions 0 of 0 open 0 0s
+SOLVED 1 positions 0 of 0 open 0 0s
+SOLVED 2 positions 0 of 0 open 0 0s
+SOLVED 3 positions 0 of 0 open 0 0s
+SOLVED 4 positions 0 of 0 open 0 0s
+SOLVED 5 positions 0 of 0 open 0 0s
+SOLVED 6 positions 0 of 0 open 0 0s
+SOLVED 7 positions 0 of 0 open 0 0s
+no file left, 927 missing
